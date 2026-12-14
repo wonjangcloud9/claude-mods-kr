@@ -1,0 +1,57 @@
+{
+  "name": "claude-mods-kr",
+  "owner": {
+    "name": "wonjangcloud9"
+  },
+  "description": "한국어로 일하는 Claude Code 사용자를 위한 필수 mod 모음. starter 하나로 다 깔린다",
+  "plugins": [
+    {
+      "name": "starter",
+      "source": "./starter",
+      "description": "필수 mod 를 한 번에 설치한다: plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함), usage-band, command-favorites, long-turn-notify",
+      "version": "0.1.0"
+    },
+    {
+      "name": "plain-korean",
+      "source": "./plain-korean",
+      "description": "결론부터 쓰고 흐름은 글자 그림으로 보여 주는 해요체 한국어 답변 스타일, 영어로 새는 답변 경고, 가독성 mod 3개, claude-warm 테마를 한 번에 설치한다",
+      "version": "0.2.0"
+    },
+    {
+      "name": "usage-band",
+      "source": "./usage-band",
+      "description": "입력창 위 오른쪽에 5시간·주간 사용량과 Claude status 를 한 줄로 보여 준다",
+      "version": "0.1.0"
+    },
+    {
+      "name": "command-favorites",
+      "source": "./command-favorites",
+      "description": "레포마다 즐겨찾는 슬래시 명령을 입력창 위 사용률 줄 왼쪽에 버튼으로 둔다. 누르면 쓰던 글 끝에 명령을 붙이고, /fav 로 넣고 뺀다",
+      "version": "0.2.0"
+    },
+    {
+      "name": "long-turn-notify",
+      "source": "./long-turn-notify",
+      "description": "2분 넘게 걸린 작업이 끝나거나 선택 창·권한 확인 창이 뜨면 맥 알림과 세션 이름 음성으로 알려 준다",
+      "version": "0.1.0"
+    },
+    {
+      "name": "plain-summary",
+      "source": "./plain-summary",
+      "description": "보고서처럼 긴 답변 아래에 작은 모델이 쓴 두 줄 쉬운 요약을 붙인다",
+      "version": "0.1.0"
+    },
+    {
+      "name": "turn-divider",
+      "source": "./turn-divider",
+      "description": "내가 보낸 질문 위에 흐린 구분선을 긋고 왼쪽에 색 막대를 세워 질문과 답의 경계를 보이게 한다",
+      "version": "0.1.0"
+    },
+    {
+      "name": "compact-tool-rows",
+      "source": "./compact-tool-rows",
+      "description": "Bash 실행 줄의 긴 명령을 첫 줄 앞부분만 보이게 줄인다",
+      "version": "0.1.0"
+    }
+  ]
+}

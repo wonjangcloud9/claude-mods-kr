@@ -1,0 +1,7 @@
+{
+  "name": "starter",
+  "version": "0.1.0",
+  "description": "필수 mod 를 한 번에 설치한다: plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함), usage-band, command-favorites, long-turn-notify",
+  "author": { "name": "wonjangcloud9" },
+  "dependencies": ["plain-korean", "usage-band", "command-favorites", "long-turn-notify"]
+}
