@@ -8,19 +8,31 @@
     {
       "name": "starter",
       "source": "./starter",
-      "description": "필수 mod 를 한 번에 설치한다: plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함), usage-band, command-favorites, long-turn-notify",
-      "version": "0.1.0"
+      "description": "필수 mod 5개와 덤 하나를 한 번에 설치한다: model-effort, usage-band, session-nickname, long-turn-notify, command-favorites, 덤 plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함)",
+      "version": "0.2.0"
     },
     {
-      "name": "plain-korean",
-      "source": "./plain-korean",
-      "description": "결론부터 쓰고 흐름은 글자 그림으로 보여 주는 해요체 한국어 답변 스타일, 영어로 새는 답변 경고, 가독성 mod 3개, claude-warm 테마를 한 번에 설치한다",
-      "version": "0.2.0"
+      "name": "model-effort",
+      "source": "./model-effort",
+      "description": "입력창 아래 상태 줄에 지금 쓰는 모델과 effort 를 보여 준다. 오퍼스인 줄 알았는데 하이쿠였던 일을 막는다",
+      "version": "0.1.0"
     },
     {
       "name": "usage-band",
       "source": "./usage-band",
       "description": "입력창 위 오른쪽에 5시간·주간 사용량과 Claude status 를 한 줄로 보여 준다",
+      "version": "0.1.0"
+    },
+    {
+      "name": "session-nickname",
+      "source": "./session-nickname",
+      "description": "새 세션에 재밌는 랜덤 이름을 붙여 @이름 으로 SendMessage 할 수 있게 한다",
+      "version": "0.3.0"
+    },
+    {
+      "name": "long-turn-notify",
+      "source": "./long-turn-notify",
+      "description": "2분 넘게 걸린 작업이 끝나거나 선택 창·권한 확인 창이 뜨면 맥 알림과 세션 이름 음성으로 알려 준다",
       "version": "0.1.0"
     },
     {
@@ -30,10 +42,10 @@
       "version": "0.2.0"
     },
     {
-      "name": "long-turn-notify",
-      "source": "./long-turn-notify",
-      "description": "2분 넘게 걸린 작업이 끝나거나 선택 창·권한 확인 창이 뜨면 맥 알림과 세션 이름 음성으로 알려 준다",
-      "version": "0.1.0"
+      "name": "plain-korean",
+      "source": "./plain-korean",
+      "description": "결론부터 쓰고 흐름은 글자 그림으로 보여 주는 해요체 한국어 답변 스타일, 영어로 새는 답변 경고, 가독성 mod 3개, claude-warm 테마를 한 번에 설치한다",
+      "version": "0.2.0"
     },
     {
       "name": "plain-summary",

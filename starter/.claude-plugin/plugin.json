@@ -1,7 +1,16 @@
 {
   "name": "starter",
-  "version": "0.1.0",
-  "description": "필수 mod 를 한 번에 설치한다: plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함), usage-band, command-favorites, long-turn-notify",
-  "author": { "name": "wonjangcloud9" },
-  "dependencies": ["plain-korean", "usage-band", "command-favorites", "long-turn-notify"]
+  "version": "0.2.0",
+  "description": "필수 mod 5개와 덤 하나를 한 번에 설치한다: model-effort, usage-band, session-nickname, long-turn-notify, command-favorites, 덤 plain-korean 묶음(plain-summary·turn-divider·compact-tool-rows 포함)",
+  "author": {
+    "name": "wonjangcloud9"
+  },
+  "dependencies": [
+    "model-effort",
+    "usage-band",
+    "session-nickname",
+    "long-turn-notify",
+    "command-favorites",
+    "plain-korean"
+  ]
 }

@@ -1,0 +1,8 @@
+{
+  "name": "model-effort",
+  "version": "0.1.0",
+  "description": "입력창 아래 상태 줄에 지금 쓰는 모델과 effort 를 보여 준다. 오퍼스인 줄 알았는데 하이쿠였던 일을 막는다",
+  "author": {
+    "name": "wonjangcloud9"
+  }
+}
